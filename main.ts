@@ -3,7 +3,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const entry =
-  "Monday arrived like a software update I never approved: slower, louder, and somehow it deleted my weekend's unsaved progress.";
+  "Monday, reviewed: the 9 a.m. ended at 9:04, and the next seven hours were everyone apologising for the 9 a.m.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", entry, "utf8");
