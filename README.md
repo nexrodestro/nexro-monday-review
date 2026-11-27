@@ -5,8 +5,7 @@ characters, and nothing else.
 
 ## The line
 
-> Monday, reviewed: the 9 a.m. ended at 9:04, and the next seven hours were
-> everyone apologising for the 9 a.m.
+> Monday: I spent 40 minutes getting to a four-minute meeting.
 
 ## How it works
 
